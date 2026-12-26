@@ -1,6 +1,6 @@
 package BST;
 
-public class Bst2 {
+public class SizeOfLargBst {
     static class Node {
         int data;
         Node left;

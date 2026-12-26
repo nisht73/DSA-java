@@ -73,7 +73,7 @@ public class Bst {
                 return root.left;
             }
 
-            //case 3 - boyh children
+            //case 3 - both children
             Node IS = findInorderSuccessor(root.right);
             root.data = IS.data;
             root.right = delete(root.right, IS.data);
