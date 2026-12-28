@@ -30,7 +30,7 @@ class priorityQ {
         // pq.add(1);
         // pq.add(7);
         while (!pq.isEmpty()) {
-            System.out.println(pq.peek());
+            System.out.println(pq.peek().name + "->" + pq.peek().rank);
             pq.remove();
         }
     }
